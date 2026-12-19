@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PEACE PANEL للتجارة العامة / المحدودة</title>
+<meta name="description" content="PEACE PANEL للتجارة العامة / المحدودة — تجارة عامة وتجارة إلكترونية في الأزياء والإكسسوارات، أربيل، العراق.">
+<meta property="og:title" content="PEACE PANEL — General Trading Ltd">
+<meta property="og:description" content="General trading and fashion e-commerce — Erbil, Kurdistan Region, Iraq.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3EEE5;--paper2:#EAE3D6;--ink:#1C1A17;--ink2:#4A453E;--muted:#7A7268;--brick:#A8432B;--brick2:#8E3621;--olive:#4F5D3A;--line:#D8CFC0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.85}
+body[dir=ltr]{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:2px;font-family:"IBM Plex Sans",sans-serif;font-size:15px}
+.logo{width:30px;height:30px;background:var(--brick);position:relative}
+.logo::after{content:"";position:absolute;inset:8px;border:2px solid var(--paper)}
+.navlinks{display:flex;gap:26px;font-size:14px;color:var(--ink2)}
+.navlinks a:hover{color:var(--brick)}
+.langs{display:flex;border:1px solid var(--ink)}
+.langs button{background:transparent;border:0;color:var(--ink);padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.langs button+button{border-inline-start:1px solid var(--ink)}
+.langs button.on{background:var(--ink);color:var(--paper)}
+.hero{padding:90px 0 80px;border-bottom:1px solid var(--line)}
+.hero small{display:inline-block;color:var(--brick);font-weight:600;font-size:14px;margin-bottom:20px;padding-inline-start:14px;border-inline-start:3px solid var(--brick)}
+.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.3;font-weight:700;max-width:900px}
+.hero h1 span{color:var(--brick)}
+.hero p{max-width:640px;margin-top:18px;font-size:18px;color:var(--ink2)}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:12px 26px;font-weight:600;font-size:15px;border:1.5px solid var(--ink)}
+.btn.gold{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.gold:hover{background:var(--brick2)}
+.btn.ghost{color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+section{padding:76px 0}
+.kicker{color:var(--olive);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(24px,3.2vw,34px);margin:6px 0 14px;font-weight:700}
+.lead{color:var(--ink2);max-width:760px;font-size:17px}
+.grid{display:grid;gap:0;margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));border-top:1px solid var(--ink)}
+.card{padding:28px 24px 30px;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line)}
+.ic{font-family:"IBM Plex Sans",sans-serif;font-size:13px;font-weight:700;color:var(--brick);margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.alt{background:var(--paper2)}
+.steps{counter-reset:s;display:grid;gap:24px;margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{padding-top:18px;border-top:3px solid var(--ink)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"IBM Plex Sans",sans-serif;font-size:30px;font-weight:700;color:var(--brick);line-height:1}
+.step h3{font-size:17px;margin:10px 0 4px}
+.step p{color:var(--muted);font-size:15px}
+.why{display:grid;gap:0 36px;margin-top:30px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.why div{display:flex;gap:14px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.why b{width:8px;height:8px;background:var(--olive);flex:none;font-size:0;transform:translateY(-2px)}
+.contact{background:var(--ink);color:var(--paper)}
+.contact .kicker{color:#C9B48A}
+.contact .lead{color:#BFB6A8}
+.cgrid{display:grid;gap:0;margin-top:34px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));border-top:1px solid #3A3630}
+.cbox{padding:22px 20px;border-bottom:1px solid #3A3630;border-inline-end:1px solid #3A3630}
+a.cbox:hover{background:#26231F}
+.cbox .t{color:#E07A5F;font-size:13px;font-weight:700}
+.cbox .v{font-size:17px;margin-top:6px;direction:ltr;unicode-bidi:plaintext}
+.cbox .v.rtl{direction:inherit}
+footer{background:var(--brick);color:#F7E9E2;font-size:13.5px;padding:22px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:64px 0 56px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="logo"></span><span>PEACE PANEL</span></a>
+    <nav class="navlinks">
+      <a href="#about" data-k="nav_about"></a>
+      <a href="#services" data-k="nav_services"></a>
+      <a href="#how" data-k="nav_how"></a>
+      <a href="#contact" data-k="nav_contact"></a>
+    </nav>
+    <div class="langs">
+      <button data-l="ar">عربي</button><button data-l="ku">کوردی</button><button data-l="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <small data-k="hero_badge"></small>
+    <h1 data-k="hero_title"></h1>
+    <p data-k="hero_sub"></p>
+    <div class="cta">
+      <a class="btn gold" href="#contact" data-k="btn_contact"></a>
+      <a class="btn ghost" href="https://wa.me/9647508209649" target="_blank" rel="noopener" data-k="btn_wa"></a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="kicker" data-k="about_k"></div>
+    <h2 data-k="about_h"></h2>
+    <p class="lead" data-k="about_p"></p>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="kicker" data-k="srv_k"></div>
+    <h2 data-k="srv_h"></h2>
+    <div class="grid">
+      <div class="card"><div class="ic">01</div><h3 data-k="s1_h"></h3><p data-k="s1_p"></p></div>
+      <div class="card"><div class="ic">02</div><h3 data-k="s2_h"></h3><p data-k="s2_p"></p></div>
+      <div class="card"><div class="ic">03</div><h3 data-k="s3_h"></h3><p data-k="s3_p"></p></div>
+      <div class="card"><div class="ic">04</div><h3 data-k="s4_h"></h3><p data-k="s4_p"></p></div>
+      <div class="card"><div class="ic">05</div><h3 data-k="s5_h"></h3><p data-k="s5_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker" data-k="how_k"></div>
+    <h2 data-k="how_h"></h2>
+    <p class="lead" data-k="how_p"></p>
+    <div class="steps">
+      <div class="step"><h3 data-k="st1_h"></h3><p data-k="st1_p"></p></div>
+      <div class="step"><h3 data-k="st2_h"></h3><p data-k="st2_p"></p></div>
+      <div class="step"><h3 data-k="st3_h"></h3><p data-k="st3_p"></p></div>
+      <div class="step"><h3 data-k="st4_h"></h3><p data-k="st4_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="kicker" data-k="why_k"></div>
+    <h2 data-k="why_h"></h2>
+    <div class="why">
+      <div><b></b><span data-k="w1"></span></div>
+      <div><b></b><span data-k="w2"></span></div>
+      <div><b></b><span data-k="w3"></span></div>
+      <div><b></b><span data-k="w4"></span></div>
+      <div><b></b><span data-k="w5"></span></div>
+      <div><b></b><span data-k="w6"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker" data-k="c_k"></div>
+    <h2 data-k="c_h"></h2>
+    <p class="lead" data-k="c_p"></p>
+    <div class="cgrid">
+      <a class="cbox" href="tel:+9647508209649"><div class="t" data-k="c_phone"></div><div class="v">+964 750 820 9649</div></a>
+      <a class="cbox" href="https://wa.me/9647508209649" target="_blank" rel="noopener"><div class="t" data-k="c_wa"></div><div class="v">+964 750 820 9649</div></a>
+      <div class="cbox"><div class="t" data-k="c_mail"></div><a class="v" style="display:block" href="mailto:peacepaneliq@gmail.com">peacepaneliq@gmail.com</a><a class="v" style="display:block;margin-top:4px" href="mailto:info.peacepanel.co@gmail.com">info.peacepanel.co@gmail.com</a></div>
+      <div class="cbox"><div class="t" data-k="c_addr"></div><div class="v rtl" data-k="c_addr_v"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span data-k="f_legal"></span>
+    <span>© 2026 Peace Panel</span>
+  </div>
+</footer>
+
+<script>
+const T={
+ar:{dir:"rtl",
+nav_about:"من نحن",nav_services:"خدماتنا",nav_how:"كيف نعمل",nav_contact:"تواصل معنا",
+hero_badge:"شركة مسجّلة في أربيل منذ 2019",
+hero_title:"<span>PEACE PANEL</span> للتجارة العامة / المحدودة",
+hero_sub:"تجارة عامة وتجارة إلكترونية في الأزياء والإكسسوارات — أربيل، إقليم كوردستان، العراق.",
+btn_contact:"تواصل معنا",btn_wa:"واتساب",
+about_k:"من نحن",about_h:"شريك تجاري متكامل لقنوات البيع",
+about_p:"PEACE PANEL شركة تجارة عامة مسجّلة في أربيل منذ عام 2019، تعمل في توفير الألبسة النسائية والمقاسات الكبيرة وملابس الأطفال والأحذية والحقائب والإكسسوارات من منصات التسوق العالمية، وتدعم شركاءها في البيع عبر تنظيم صفحاتهم وترويجها وتزويدهم بالأنظمة التي تنظّم أعمالهم.",
+srv_k:"خدماتنا",srv_h:"ماذا نقدّم",
+s1_h:"الاستيراد والتوريد",s1_p:"استيراد وتوريد المنتجات من منصات التسوق العالمية.",
+s2_h:"البيع بالجملة والمفرد",s2_p:"بيع بالجملة والمفرد حسب الطلب.",
+s3_h:"تنظيم وإدارة وترويج صفحات البيع",s3_p:"تنظيم وإدارة وترويج صفحات البيع على فيسبوك وإنستغرام وتجهيزها بالمنتجات.",
+s4_h:"إدارة وتنظيم التوصيل",s4_p:"إدارة وتنظيم توصيل الطلبات إلى كافة المحافظات.",
+s5_h:"أنظمة إدارة الأعمال",s5_p:"تجهيز أنظمة إدارة خاصة بالأعمال، مثل متابعة الطلبات والمخزون والفواتير.",
+how_k:"كيف نعمل",how_h:"نموذج الشراكة مع بائعينا",
+how_p:"نوفّر المنتج جاهزاً لشريك البيع، وهو يبيع ويدير طلباته ومخزونه، ونحن معه في الترويج والإدارة والأنظمة.",
+st1_h:"اختيار المنتج",st1_p:"نختار المنتجات المناسبة لاحتياج السوق.",
+st2_h:"التوفير والاستيراد",st2_p:"نوفّر المنتجات ونستوردها ونوصلها جاهزة لشريك البيع.",
+st3_h:"البيع عبر الشريك",st3_p:"يبيع شريكنا عبر صفحاته ويدير طلباته ومخزونه.",
+st4_h:"الدعم والمتابعة",st4_p:"نساعد في الترويج وإدارة الصفحات والأنظمة والمتابعة المستمرة.",
+why_k:"لماذا نحن",why_h:"لماذا PEACE PANEL",
+w1:"أتمتة العمل وتقليل الجهد اليدوي.",w2:"سيطرة كاملة على متابعة الطلبات.",w3:"تنظيم وإدارة صفحات فيسبوك وإنستغرام.",w4:"كشف القيود والمشاكل على الصفحات والمساعدة في تصحيحها.",w5:"ربط الصفحات مع واتساب وإنستغرام.",w6:"تهيئة بيئة عمل متكاملة للفريق.",
+c_k:"تواصل معنا",c_h:"نرحّب بالتعاون والشراكات",c_p:"للتواصل والاستفسار والشراكة، راسلونا أو اتصلوا بنا.",
+c_phone:"الهاتف",c_wa:"واتساب",c_mail:"البريد الإلكتروني",c_addr:"العنوان",c_addr_v:"أربيل — زين ستي، فيلا 510، إقليم كوردستان، العراق",
+f_legal:"PEACE PANEL للتجارة العامة / المحدودة — رقم التسجيل 27956، مديرية شركات أربيل"},
+ku:{dir:"rtl",
+nav_about:"دەربارەی ئێمە",nav_services:"خزمەتگوزارییەکان",nav_how:"چۆن کار دەکەین",nav_contact:"پەیوەندی",
+hero_badge:"کۆمپانیایەکی تۆمارکراو لە هەولێر لە ساڵی 2019ەوە",
+hero_title:"کۆمپانیای <span>PEACE PANEL</span> بۆ بازرگانی گشتی / سنووردار",
+hero_sub:"بازرگانی گشتی و بازرگانی ئەلیکترۆنی لە بواری جلوبەرگ و ئێکسسوارات — هەولێر، هەرێمی کوردستان، عێراق.",
+btn_contact:"پەیوەندیمان پێوە بکە",btn_wa:"واتسئاپ",
+about_k:"دەربارەی ئێمە",about_h:"هاوبەشێکی بازرگانی تەواو بۆ کەناڵەکانی فرۆشتن",
+about_p:"PEACE PANEL کۆمپانیایەکی بازرگانی گشتییە کە لە ساڵی 2019ەوە لە هەولێر تۆمارکراوە. کار لە دابینکردنی جلوبەرگی ئافرەتان و قەبارە گەورەکان، جلی منداڵان، پێڵاو، جانتا و ئێکسسوارات دەکات لە پلاتفۆرمە جیهانییەکانی بازاڕکردن، و پاڵپشتی هاوبەشەکانی دەکات لە ڕێکخستن و بڵاوکردنەوەی پەڕەکانیان و دابینکردنی سیستەمەکانی بەڕێوەبردن.",
+srv_k:"خزمەتگوزارییەکان",srv_h:"چی پێشکەش دەکەین",
+s1_h:"هاوردەکردن و دابینکردن",s1_p:"هاوردەکردن و دابینکردنی بەرهەم لە پلاتفۆرمە جیهانییەکانی بازاڕکردن.",
+s2_h:"فرۆشتنی کۆ و تاک",s2_p:"فرۆشتنی کۆ و تاک بەپێی داواکاری.",
+s3_h:"ڕێکخستن و بەڕێوەبردن و بڵاوکردنەوەی پەڕەکانی فرۆشتن",s3_p:"ڕێکخستن و بەڕێوەبردن و بڵاوکردنەوەی پەڕەکانی فرۆشتن لە فەیسبووک و ئینستاگرام و ئامادەکردنیان بە بەرهەم.",
+s4_h:"بەڕێوەبردن و ڕێکخستنی گەیاندن",s4_p:"بەڕێوەبردن و ڕێکخستنی گەیاندنی داواکارییەکان بۆ هەموو پارێزگاکان.",
+s5_h:"سیستەمەکانی بەڕێوەبردنی کار",s5_p:"ئامادەکردنی سیستەمی تایبەت بە بەڕێوەبردنی کار، وەک بەدواداچوونی داواکاری و کۆگا و پسوولەکان.",
+how_k:"چۆن کار دەکەین",how_h:"مۆدێلی هاوبەشی لەگەڵ فرۆشیارەکانمان",
+how_p:"بەرهەم ئامادە دەکەین بۆ هاوبەشی فرۆشتن، ئەو دەفرۆشێت و داواکاری و کۆگاکەی بەڕێوە دەبات، و ئێمە لە بڵاوکردنەوە و بەڕێوەبردن و سیستەمەکاندا لەگەڵیداین.",
+st1_h:"هەڵبژاردنی بەرهەم",st1_p:"بەرهەمی گونجاو بۆ پێداویستی بازاڕ هەڵدەبژێرین.",
+st2_h:"دابینکردن و هاوردەکردن",st2_p:"بەرهەمەکان دابین و هاوردە دەکەین و ئامادە دەیگەیەنین بە هاوبەشی فرۆشتن.",
+st3_h:"فرۆشتن لە ڕێگەی هاوبەش",st3_p:"هاوبەشەکەمان لە ڕێگەی پەڕەکانیەوە دەفرۆشێت و داواکاری و کۆگاکەی بەڕێوە دەبات.",
+st4_h:"پاڵپشتی و بەدواداچوون",st4_p:"یارمەتی دەدەین لە بڵاوکردنەوە و بەڕێوەبردنی پەڕەکان و سیستەمەکان و بەدواداچوونی بەردەوام.",
+why_k:"بۆچی ئێمە",why_h:"بۆچی PEACE PANEL",
+w1:"ئۆتۆماتیککردنی کار و کەمکردنەوەی ماندووبوونی دەستی.",w2:"کۆنترۆڵی تەواو بەسەر بەدواداچوونی داواکارییەکاندا.",w3:"ڕێکخستن و بەڕێوەبردنی پەڕەکانی فەیسبووک و ئینستاگرام.",w4:"دۆزینەوەی سنووردارکردن و کێشەکانی پەڕەکان و یارمەتیدان لە چاککردنیان.",w5:"بەستنەوەی پەڕەکان بە واتسئاپ و ئینستاگرامەوە.",w6:"ئامادەکردنی ژینگەیەکی کاری تەواو بۆ تیم.",
+c_k:"پەیوەندی",c_h:"بەخێرهاتنی هاوکاری و هاوبەشی دەکەین",c_p:"بۆ پەیوەندی و پرسیار و هاوبەشی، نامەمان بۆ بنێرن یان پەیوەندیمان پێوە بکەن.",
+c_phone:"تەلەفۆن",c_wa:"واتسئاپ",c_mail:"ئیمەیڵ",c_addr:"ناونیشان",c_addr_v:"هەولێر — زین ستی، ڤێلا 510، هەرێمی کوردستان، عێراق",
+f_legal:"کۆمپانیای PEACE PANEL بۆ بازرگانی گشتی / سنووردار — ژمارەی تۆمار 27956، بەڕێوەبەرایەتی کۆمپانیاکانی هەولێر"},
+en:{dir:"ltr",
+nav_about:"About",nav_services:"Services",nav_how:"How we work",nav_contact:"Contact",
+hero_badge:"Registered company in Erbil since 2019",
+hero_title:"<span>PEACE PANEL</span> General Trading Ltd",
+hero_sub:"General trading and fashion & accessories e-commerce — Erbil, Kurdistan Region, Iraq.",
+btn_contact:"Contact us",btn_wa:"WhatsApp",
+about_k:"About us",about_h:"A complete commercial partner for sales channels",
+about_p:"PEACE PANEL is a general trading company registered in Erbil since 2019. We source women's fashion and plus sizes, kids' clothing, shoes, bags and accessories from global shopping platforms, and support our sales partners by organizing and promoting their pages and providing the systems that run their business.",
+srv_k:"Services",srv_h:"What we offer",
+s1_h:"Import & supply",s1_p:"Importing and supplying products from global shopping platforms.",
+s2_h:"Wholesale & retail",s2_p:"Wholesale and retail sales on demand.",
+s3_h:"Sales page organization, management & promotion",s3_p:"Organizing, managing and promoting sales pages on Facebook and Instagram, and stocking them with products.",
+s4_h:"Delivery management",s4_p:"Managing and organizing order delivery to all governorates.",
+s5_h:"Business management systems",s5_p:"Building custom business systems such as order tracking, inventory and invoicing.",
+how_k:"How we work",how_h:"Our partnership model with sellers",
+how_p:"We provide ready products to our sales partner; the partner sells and manages their own orders and stock, while we support promotion, management and systems.",
+st1_h:"Product selection",st1_p:"We select products that fit market demand.",
+st2_h:"Sourcing & import",st2_p:"We source, import and deliver products ready to the sales partner.",
+st3_h:"Sales by the partner",st3_p:"Our partner sells through their pages and manages orders and stock.",
+st4_h:"Support & follow-up",st4_p:"We help with promotion, page management, systems and continuous follow-up.",
+why_k:"Why us",why_h:"Why PEACE PANEL",
+w1:"Workflow automation that reduces manual effort.",w2:"Full control over order tracking.",w3:"Organized management of Facebook and Instagram pages.",w4:"Detecting page restrictions and issues and helping fix them.",w5:"Connecting pages with WhatsApp and Instagram.",w6:"Setting up a complete working environment for the team.",
+c_k:"Contact",c_h:"We welcome cooperation and partnerships",c_p:"For enquiries and partnerships, message or call us.",
+c_phone:"Phone",c_wa:"WhatsApp",c_mail:"Email",c_addr:"Address",c_addr_v:"Villa 510, Zain City, Erbil, Kurdistan Region, Iraq",
+f_legal:"PEACE PANEL General Trading Ltd — Registration No. 27956, Erbil Companies Directorate"}};
+function setLang(l){const d=T[l];document.documentElement.lang=l==="ku"?"ckb":l;document.documentElement.dir=d.dir;document.body.dir=d.dir;
+document.querySelectorAll("[data-k]").forEach(e=>{const v=d[e.dataset.k];if(v!==undefined)e.innerHTML=v});
+document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+try{localStorage.setItem("pp_lang",l)}catch(e){}}
+document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let s="ar";try{s=localStorage.getItem("pp_lang")||"ar"}catch(e){}
+setLang(T[s]?s:"ar");
+</script>
+</body>
+</html>
